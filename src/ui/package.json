@@ -1,0 +1,1 @@
+{"name":"scope-offline","version":"1.0.0","private":true,"dependencies":{"@tailwindcss/cli":"^4.3.5","@ui-sdk/core":"0.1.0-beta.13","@ui-sdk/react":"0.1.0-beta.13","esbuild":"^0.28.2","lucide-react":"^1.91.0","react":"^19.3.1","react-dom":"^19.3.1","tailwindcss":"^4.3.5"}}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.spec
+node_modules/
+dist/
+build/
+samples/
+src/ui/output.css
+*.msix
+*.exe
+*.zip
+*.pfx
+.env
+Thumbs.db
+.DS_Store
